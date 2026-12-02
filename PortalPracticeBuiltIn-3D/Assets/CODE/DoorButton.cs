@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class DoorButton : MonoBehaviour
 {
-    Door door;
+    public Door door;
     Vector3 StartPoint;
     Vector3 EndPoint;
     public Transform endPoint;
